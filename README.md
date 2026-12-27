@@ -2,6 +2,8 @@
 
 A React app that looks up a GitHub username and shows the person's public profile.
 
+**Live demo:** https://xgithubdetails-tau.vercel.app
+
 ## Features
 
 - Search with the **Search** button or the Enter key.
